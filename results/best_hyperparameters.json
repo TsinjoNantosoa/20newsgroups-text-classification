@@ -1,0 +1,122 @@
+{
+  "TF-IDF + SVM": {
+    "classifier__C": 1,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 5,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "TF-IDF + Softmax": {
+    "classifier__C": 1,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 5,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "Bag-of-Words + Boosting": {
+    "classifier__learning_rate": 0.1,
+    "classifier__max_depth": 3,
+    "classifier__n_estimators": 200,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "TF-IDF + Boosting": {
+    "classifier__learning_rate": 0.1,
+    "classifier__max_depth": 5,
+    "classifier__n_estimators": 200,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "Bag-of-Words + SVM": {
+    "classifier__C": 0.01,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "N-gram + Boosting": {
+    "classifier__learning_rate": 0.1,
+    "classifier__max_depth": 5,
+    "classifier__n_estimators": 100,
+    "vectorizer__max_features": 5000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "N-gram + SVM": {
+    "classifier__C": 0.01,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "Bag-of-Words + Random Forest": {
+    "classifier__max_depth": 30,
+    "classifier__min_samples_split": 10,
+    "classifier__n_estimators": 200,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "TF-IDF + Random Forest": {
+    "classifier__max_depth": 30,
+    "classifier__min_samples_split": 5,
+    "classifier__n_estimators": 200,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "N-gram + Random Forest": {
+    "classifier__max_depth": 30,
+    "classifier__min_samples_split": 5,
+    "classifier__n_estimators": 200,
+    "vectorizer__max_features": 5000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "N-gram + Softmax": {
+    "classifier__C": 1,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "Bag-of-Words + Softmax": {
+    "classifier__C": 0.1,
+    "vectorizer__max_features": 7000,
+    "vectorizer__min_df": 2,
+    "vectorizer__ngram_range": [
+      1,
+      1
+    ]
+  }
+}

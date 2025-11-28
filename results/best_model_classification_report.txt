@@ -1,0 +1,14 @@
+Meilleur Modèle: TF-IDF + SVM
+
+                    precision    recall  f1-score   support
+
+       alt.atheism       0.64      0.59      0.61       319
+     comp.graphics       0.86      0.88      0.87       389
+rec.sport.baseball       0.76      0.83      0.79       397
+  rec.sport.hockey       0.88      0.87      0.87       399
+         sci.space       0.81      0.80      0.81       394
+talk.religion.misc       0.62      0.59      0.61       251
+
+          accuracy                           0.78      2149
+         macro avg       0.76      0.76      0.76      2149
+      weighted avg       0.78      0.78      0.78      2149
